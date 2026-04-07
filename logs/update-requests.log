@@ -1,0 +1,7 @@
+2026-04-07T08:41:43.2539643+03:00	PUT /api/users/{id}	SUCCESS	user id=1
+2026-04-07T08:41:43.7824288+03:00	PUT /api/users/{id}/email	SUCCESS	user id=1
+2026-04-07T08:52:13.0693271+03:00	PUT /api/users/{id}	SUCCESS	user id=1
+2026-04-07T08:53:12.7884657+03:00	PUT /api/users/{id}	SUCCESS	user id=1
+2026-04-07T08:58:16.4316901+03:00	PUT /api/users/{id}	SUCCESS	user id=1
+2026-04-07T08:59:13.9212917+03:00	PUT /api/users/{id}/email	SUCCESS	user id=1
+2026-04-07T08:59:15.5239810+03:00	PUT /api/users/{id}/email	FAILED	no row for id=1 and username match
